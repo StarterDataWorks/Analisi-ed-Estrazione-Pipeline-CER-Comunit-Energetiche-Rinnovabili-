@@ -67,7 +67,7 @@ Modello a Concentrazione di Potenza (Basilicata, Molise): pochi impianti ma di g
 Modello Ibrido (Piemonte): elevata presenza capillare combinata con una capacità produttiva medio-alta per singolo impianto (~130 kW/impianto), che ne fa la regione leader per potenza complessiva installata.
 
  **Dashboard Interattiva:**  
- https://https://github.com/StarterDataWorks/Analisi-ed-Estrazione-Pipeline-CER-Comunit-Energetiche-Rinnovabili-/edit/main/README.md/quadro_generale_cer_2x2.html
+ https://github.com/StarterDataWorks/Analisi-ed-Estrazione-Pipeline-CER-Comunit-Energetiche-Rinnovabili-/edit/main/README.md/quadro_generale_cer_2x2.html
  
 4. Segmentazione per Fasce di Taglia: Capillarità vs Potenza
 
